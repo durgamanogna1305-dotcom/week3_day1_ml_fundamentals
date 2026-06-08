@@ -1,0 +1,14 @@
+1.  What is Machine Learning?
+Machine Learning is a branch of Artificial Intelligence that enables computers to learn patterns from data and make predictions without being explicitly programmed.
+
+2.  What is a Feature?
+A feature is an input variable used by a machine learning model to make predictions.
+
+3.  What is a Label?
+A label is the target value that the model tries to predict.
+
+4.  What is Linear Regression?
+Linear Regression is a supervised machine learning algorithm used to predict continuous numerical values.
+
+5.  Why do we split data into training and testing sets?
+Training data teaches the model while testing data checks how well the model performs on unseen data.
