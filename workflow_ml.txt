@@ -1,0 +1,39 @@
+1. Data Collection
+Data collection means gathering all the raw information you need for your project. 
+For example, we collected facts about students, like how many hours they studied, their attendance, and their final marks.
+Without collecting this initial information, we cannot build a machine learning model.
+
+2. Data Cleaning
+Data cleaning means fixing or removing bad data before the computer looks at it. 
+This involves filling in empty spaces, removing duplicate information, and fixing mistakes (like a negative test score). 
+Cleaning the data ensures the computer learns from good, accurate information.
+
+3. Feature Selection
+Feature selection means choosing which pieces of information are useful for making a prediction. 
+In this dataset, Study_Hours, Attendance, and Assignments are chosen as the inputs (Features). 
+Marks is chosen as the final output (Label) that we want the computer to guess.
+
+4. Train-Test Split
+Train-test split means dividing your data into two separate piles. 
+The biggest pile (the training set) is used to let the computer practice and find patterns. 
+The smaller pile (the testing set) is hidden away and used later to see if the computer actually learned anything.
+
+5. Model Training
+Model training is the step where the computer actively learns from the training data. 
+The computer looks at the inputs and outputs together to see how study hours and attendance change the final marks. 
+Over time, the computer creates a formula or a "rulebook" based on these patterns.
+
+6. Testing
+Testing means giving the computer a quiz using the data we hid during the split phase. 
+We show the computer the student's study hours and attendance, but we do not show it the real marks. 
+The computer has to use its new rulebook to guess what the marks should be.
+
+7. Evaluation
+Evaluation means grading the computer's quiz to see how well it did. 
+We compare the computer's guesses against the actual, real marks of the students. 
+If the guesses are very close to the real scores, it means our model is accurate and ready to use.
+
+8. Prediction
+Prediction is the final step where we use the successful model on brand-new data. 
+For example, if a new student joins the class, we can type in their study hours and attendance. 
+The model will instantly tell us what final mark that student is likely to get.
